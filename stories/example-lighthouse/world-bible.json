@@ -1,0 +1,48 @@
+{
+  "characters": {
+    "protagonist": {
+      "name": "Alex Chen",
+      "age": 17,
+      "description": "A curious teenager with a knack for finding trouble. Wears a worn leather jacket and carries a vintage compass that belonged to their grandmother.",
+      "traits": ["curious", "stubborn", "brave"],
+      "relationships": { "sister": "maya" },
+      "arc": "Learns to trust others and face fear head-on"
+    },
+    "keeper": {
+      "name": "Old Tom Marsh",
+      "age": 72,
+      "description": "The lighthouse keeper for forty years. Weathered face, kind eyes that hold dark secrets. Walks with a limp from an old injury he won't discuss.",
+      "traits": ["secretive", "protective", "haunted"],
+      "relationships": {},
+      "role": "guardian"
+    },
+    "maya": {
+      "name": "Maya Chen",
+      "age": 15,
+      "description": "Alex's younger sister, a skeptic who doesn't believe in ghosts but is terrified of the dark.",
+      "traits": ["logical", "anxious", "loyal"],
+      "relationships": { "sibling": "protagonist" },
+      "role": "supporting"
+    }
+  },
+  "locations": {
+    "lighthouse-exterior": {
+      "name": "Blackrock Lighthouse",
+      "description": "A crumbling lighthouse perched on jagged black rocks at the edge of a cliff. The paint peels in long strips, and the light hasn't worked in years — or so the locals say."
+    },
+    "lighthouse-interior": {
+      "name": "Lighthouse Interior",
+      "description": "A spiral staircase winds upward into darkness. The walls are lined with old maritime maps and faded photographs of ships that never returned."
+    },
+    "cliff-path": {
+      "name": "The Cliff Path",
+      "description": "A narrow, crumbling path that wraps around the lighthouse base. The sea crashes against the rocks below, sending up sprays of icy saltwater."
+    }
+  },
+  "rules": [
+    "The ghost can only appear after sunset",
+    "Characters cannot leave the island until dawn",
+    "The compass glows faintly when supernatural forces are near"
+  ],
+  "timeline": "Single night, approximately 8 PM to 6 AM"
+}

@@ -1,0 +1,50 @@
+{
+  "story": {
+    "title": "The Haunted Lighthouse",
+    "genre": "horror",
+    "audience": "young-adult",
+    "tone": "suspenseful with dark humor",
+    "themes": [
+      "isolation",
+      "guilt",
+      "redemption"
+    ],
+    "target_depth": 2,
+    "branching_factor": "2",
+    "art_style": "Dark watercolor illustration, muted palette, dramatic lighting",
+    "created": "2026-02-28",
+    "status": "complete"
+  },
+  "chapters": {
+    "a-knock-on-door": {
+      "path": "a-knock-on-door/chapter.md",
+      "title": "The Keeper's Warning",
+      "summary": "Alex knocks on the door and meets Old Tom Marsh, the lighthouse keeper who has been waiting — and who has a dire warning about what happens after midnight.",
+      "is_terminal": true,
+      "choices": []
+    },
+    "b-sneak-around-back": {
+      "path": "b-sneak-around-back/chapter.md",
+      "title": "The Cliff Path",
+      "summary": "Alex takes the narrow cliff path and discovers a hidden cave entrance beneath the lighthouse — along with evidence that the lighthouse's dark history runs deeper than local legends suggest.",
+      "is_terminal": true,
+      "choices": []
+    },
+    "root": {
+      "path": "chapter.md",
+      "title": "Arrival at Blackrock",
+      "summary": "Alex arrives at the abandoned lighthouse on a dare, only to discover it may not be as empty as everyone believes.",
+      "is_terminal": false,
+      "choices": [
+        {
+          "text": "Knock on the front door",
+          "path": "a-knock-on-door"
+        },
+        {
+          "text": "Sneak around to the cliff side",
+          "path": "b-sneak-around-back"
+        }
+      ]
+    }
+  }
+}

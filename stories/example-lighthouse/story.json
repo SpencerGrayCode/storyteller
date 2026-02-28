@@ -1,0 +1,12 @@
+{
+  "title": "The Haunted Lighthouse",
+  "genre": "horror",
+  "audience": "young-adult",
+  "tone": "suspenseful with dark humor",
+  "themes": ["isolation", "guilt", "redemption"],
+  "target_depth": 2,
+  "branching_factor": "2",
+  "art_style": "Dark watercolor illustration, muted palette, dramatic lighting",
+  "created": "2026-02-28",
+  "status": "complete"
+}
